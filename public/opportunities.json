@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T23:29:13.718Z",
+  "generatedAt": "2026-11-29T23:50:04.156Z",
   "source": "github-actions-static-json",
-  "itemCount": 161,
+  "itemCount": 155,
   "items": [
     {
       "id": "84b62d9ff83194a6",
@@ -100,7 +100,7 @@
       "source": "위비티",
       "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112475",
       "summary": "분야 :",
-      "deadline": "2026-11-30",
+      "deadline": "2026-12-01",
       "publishedAt": "",
       "careerTags": [
         "IT/소프트웨어"
@@ -950,13 +950,13 @@
       "active": true
     },
     {
-      "id": "ad07785cd8da9911",
-      "title": "TJ 서포터즈 티플즈 12기 모집",
+      "id": "8d3b90bc893ad71b",
+      "title": "울릉울릉 뷰(view) 파인더 1기 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112509",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112498",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-11-30",
+      "deadline": "2026-12-07",
       "publishedAt": "",
       "careerTags": [],
       "recommendationTags": [
@@ -1025,22 +1025,28 @@
       "active": true
     },
     {
-      "id": "8d3b90bc893ad71b",
-      "title": "울릉울릉 뷰(view) 파인더 1기 모집",
+      "id": "f5637b442fba8f51",
+      "title": "2027 공소청 국민기자단 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112498",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112485",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-07",
+      "deadline": "2026-12-08",
       "publishedAt": "",
-      "careerTags": [],
+      "careerTags": [
+        "언론고시 (기자/PD)"
+      ],
       "recommendationTags": [
         "marketing",
-        "contents"
+        "contents",
+        "media",
+        "writing"
       ],
       "weightedTags": {
         "marketing": 8,
-        "contents": 6
+        "contents": 8,
+        "media": 8,
+        "writing": 5
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -1089,28 +1095,26 @@
       "active": true
     },
     {
-      "id": "f5637b442fba8f51",
-      "title": "2027 공소청 국민기자단 모집",
+      "id": "e63f30d0bcaa8374",
+      "title": "다나와 AI다나와 에디터 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112485",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112471",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-08",
+      "deadline": "2026-12-03",
       "publishedAt": "",
       "careerTags": [
-        "언론고시 (기자/PD)"
+        "IT/소프트웨어"
       ],
       "recommendationTags": [
         "marketing",
         "contents",
-        "media",
-        "writing"
+        "ai"
       ],
       "weightedTags": {
         "marketing": 8,
-        "contents": 8,
-        "media": 8,
-        "writing": 5
+        "contents": 6,
+        "ai": 4
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -1148,69 +1152,6 @@
         "design": 8,
         "ux": 7,
         "portfolio": 6
-      },
-      "recommendationType": "competition",
-      "recommendationCat": "project",
-      "baseWeight": 7,
-      "recommendedGrades": [
-        2,
-        3
-      ],
-      "taggedBy": "keyword",
-      "active": true
-    },
-    {
-      "id": "e63f30d0bcaa8374",
-      "title": "다나와 AI다나와 에디터 모집",
-      "type": "공모전",
-      "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112471",
-      "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-03",
-      "publishedAt": "",
-      "careerTags": [
-        "IT/소프트웨어"
-      ],
-      "recommendationTags": [
-        "marketing",
-        "contents",
-        "ai"
-      ],
-      "weightedTags": {
-        "marketing": 8,
-        "contents": 6,
-        "ai": 4
-      },
-      "recommendationType": "competition",
-      "recommendationCat": "project",
-      "baseWeight": 7,
-      "recommendedGrades": [
-        2,
-        3
-      ],
-      "taggedBy": "keyword",
-      "active": true
-    },
-    {
-      "id": "d4c653d499daafb7",
-      "title": "2026년 제2회 충청권 SW중심대학 인공지능 활용 아이디어 공모전",
-      "type": "공모전",
-      "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112562",
-      "summary": "분야 : 기획/아이디어",
-      "deadline": "2026-11-30",
-      "publishedAt": "",
-      "careerTags": [
-        "IT/소프트웨어",
-        "기획/마케팅"
-      ],
-      "recommendationTags": [
-        "ai",
-        "software"
-      ],
-      "weightedTags": {
-        "ai": 8,
-        "software": 6
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -2906,34 +2847,6 @@
       "active": true
     },
     {
-      "id": "64cf83b6503b2432",
-      "title": "2026년 11월 KESEL × 이퓨쳐 DISCOVERY 영어말하기대회",
-      "type": "공모전",
-      "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112336",
-      "summary": "분야 : 기타",
-      "deadline": "2026-11-30",
-      "publishedAt": "",
-      "careerTags": [],
-      "recommendationTags": [
-        "global",
-        "language"
-      ],
-      "weightedTags": {
-        "global": 7,
-        "language": 7
-      },
-      "recommendationType": "competition",
-      "recommendationCat": "lang",
-      "baseWeight": 7,
-      "recommendedGrades": [
-        2,
-        3
-      ],
-      "taggedBy": "keyword",
-      "active": true
-    },
-    {
       "id": "d0095c837eff0e41",
       "title": "제3회 너의 드론이 보여 사진 공모전",
       "type": "공모전",
@@ -3030,51 +2943,6 @@
         "language": 7,
         "writing": 5,
         "ai": 4
-      },
-      "recommendationType": "competition",
-      "recommendationCat": "lang",
-      "baseWeight": 7,
-      "recommendedGrades": [
-        2,
-        3
-      ],
-      "taggedBy": "keyword",
-      "active": true
-    },
-    {
-      "id": "157924d7696bfd07",
-      "title": "쉽고 바른 정보통신기술(ICT) 공공언어 웹툰 공모전",
-      "type": "공모전",
-      "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112325",
-      "summary": "분야 : 디자인/캐릭터/웹툰",
-      "deadline": "2026-11-30",
-      "publishedAt": "",
-      "careerTags": [
-        "기획/마케팅",
-        "패션/의류"
-      ],
-      "recommendationTags": [
-        "frontend",
-        "software",
-        "public",
-        "design",
-        "ux",
-        "global",
-        "language",
-        "portfolio",
-        "ncs"
-      ],
-      "weightedTags": {
-        "frontend": 9,
-        "software": 8,
-        "public": 8,
-        "design": 8,
-        "ux": 7,
-        "global": 7,
-        "language": 7,
-        "portfolio": 6,
-        "ncs": 6
       },
       "recommendationType": "competition",
       "recommendationCat": "lang",
@@ -4013,39 +3881,6 @@
       "active": true
     },
     {
-      "id": "9bd746674a28a209",
-      "title": "제2회 서울대학교 SNU Commons 중앙도서관 융합 미디어 작품 공모전",
-      "type": "공모전",
-      "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112167",
-      "summary": "분야 : 영상/UCC/사진",
-      "deadline": "2026-11-30",
-      "publishedAt": "",
-      "careerTags": [
-        "기획/마케팅",
-        "언론고시 (기자/PD)"
-      ],
-      "recommendationTags": [
-        "media",
-        "contents",
-        "writing"
-      ],
-      "weightedTags": {
-        "media": 8,
-        "contents": 8,
-        "writing": 5
-      },
-      "recommendationType": "competition",
-      "recommendationCat": "project",
-      "baseWeight": 7,
-      "recommendedGrades": [
-        2,
-        3
-      ],
-      "taggedBy": "keyword",
-      "active": true
-    },
-    {
       "id": "db75c633c8c43286",
       "title": "[한국체육산업개발(주)] 공공데이터 활용 경진대회",
       "type": "공모전",
@@ -4495,43 +4330,6 @@
         "media": 8,
         "contents": 8,
         "writing": 5
-      },
-      "recommendationType": "competition",
-      "recommendationCat": "project",
-      "baseWeight": 7,
-      "recommendedGrades": [
-        2,
-        3
-      ],
-      "taggedBy": "keyword",
-      "active": true
-    },
-    {
-      "id": "29baa860c8087657",
-      "title": "타구·바쿠와 함께하는 신규 캐릭터 기념품 디자인 공모전",
-      "type": "공모전",
-      "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=111939",
-      "summary": "분야 : 디자인/캐릭터/웹툰",
-      "deadline": "2026-11-30",
-      "publishedAt": "",
-      "careerTags": [
-        "기획/마케팅",
-        "패션/의류"
-      ],
-      "recommendationTags": [
-        "frontend",
-        "software",
-        "design",
-        "ux",
-        "portfolio"
-      ],
-      "weightedTags": {
-        "frontend": 9,
-        "software": 8,
-        "design": 8,
-        "ux": 7,
-        "portfolio": 6
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
