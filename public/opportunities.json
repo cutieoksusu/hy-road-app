@@ -1,45 +1,33 @@
 {
-  "generatedAt": "2026-12-08T06:01:22.251Z",
+  "generatedAt": "2026-12-09T03:29:04.386Z",
   "source": "github-actions-static-json",
-  "itemCount": 135,
+  "itemCount": 131,
   "items": [
     {
-      "id": "38b89fb05341a8bf",
-      "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전",
+      "id": "68d906314f08091b",
+      "title": "그루터기 학습멘토링 같이에듀 7기 대학생 멘토 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112732",
-      "summary": "분야 : 광고/마케팅, 영상/UCC/사진, 웹/모바일/IT, 예체능/미술/음악, 대외활동/서포터즈",
-      "deadline": "2026-12-13",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112688",
+      "summary": "분야 : 광고/마케팅, 예체능/미술/음악, 대외활동/서포터즈, 봉사활동, 취업/창업, 기타",
+      "deadline": "2026-12-28",
       "publishedAt": "",
       "careerTags": [
-        "IT/소프트웨어",
-        "기획/마케팅",
-        "금융/은행"
+        "기획/마케팅"
       ],
       "recommendationTags": [
-        "frontend",
-        "mobile",
-        "software",
         "marketing",
+        "startup",
         "contents",
-        "finance",
-        "media",
-        "economics",
-        "portfolio",
-        "writing"
+        "education",
+        "management"
       ],
       "weightedTags": {
-        "frontend": 9,
-        "mobile": 9,
-        "software": 8,
         "marketing": 8,
-        "contents": 8,
-        "finance": 8,
-        "media": 8,
-        "economics": 7,
-        "portfolio": 6,
-        "writing": 5
+        "startup": 7,
+        "contents": 6,
+        "education": 5,
+        "management": 5
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -136,30 +124,42 @@
       "active": true
     },
     {
-      "id": "68d906314f08091b",
-      "title": "그루터기 학습멘토링 같이에듀 7기 대학생 멘토 모집",
+      "id": "1b401334ae1c8151",
+      "title": "한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112688",
-      "summary": "분야 : 광고/마케팅, 예체능/미술/음악, 대외활동/서포터즈, 봉사활동, 취업/창업, 기타",
-      "deadline": "2026-12-28",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112682",
+      "summary": "분야 : 광고/마케팅, 영상/UCC/사진, 웹/모바일/IT, 예체능/미술/음악, 대외활동/서포터즈",
+      "deadline": "2026-12-29",
       "publishedAt": "",
       "careerTags": [
-        "기획/마케팅"
+        "IT/소프트웨어",
+        "기획/마케팅",
+        "금융/은행"
       ],
       "recommendationTags": [
+        "frontend",
+        "mobile",
+        "software",
         "marketing",
-        "startup",
         "contents",
-        "education",
-        "management"
+        "finance",
+        "investment",
+        "media",
+        "startup",
+        "portfolio"
       ],
       "weightedTags": {
+        "frontend": 9,
+        "mobile": 9,
+        "software": 8,
         "marketing": 8,
+        "contents": 8,
+        "finance": 8,
+        "investment": 8,
+        "media": 8,
         "startup": 7,
-        "contents": 6,
-        "education": 5,
-        "management": 5
+        "portfolio": 6
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -239,18 +239,17 @@
       "active": true
     },
     {
-      "id": "1b401334ae1c8151",
-      "title": "한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전",
+      "id": "84b62d9ff83194a6",
+      "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112682",
-      "summary": "분야 : 광고/마케팅, 영상/UCC/사진, 웹/모바일/IT, 예체능/미술/음악, 대외활동/서포터즈",
-      "deadline": "2026-12-29",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112589",
+      "summary": "분야 : 광고/마케팅, 논문/리포트, 웹/모바일/IT, 게임/소프트웨어, 예체능/미술/음악, 대외활동/서포터즈",
+      "deadline": "2027-01-05",
       "publishedAt": "",
       "careerTags": [
         "IT/소프트웨어",
-        "기획/마케팅",
-        "금융/은행"
+        "기획/마케팅"
       ],
       "recommendationTags": [
         "frontend",
@@ -258,11 +257,10 @@
         "software",
         "marketing",
         "contents",
-        "finance",
-        "investment",
         "media",
-        "startup",
-        "portfolio"
+        "portfolio",
+        "writing",
+        "ai"
       ],
       "weightedTags": {
         "frontend": 9,
@@ -270,11 +268,10 @@
         "software": 8,
         "marketing": 8,
         "contents": 8,
-        "finance": 8,
-        "investment": 8,
         "media": 8,
-        "startup": 7,
-        "portfolio": 6
+        "portfolio": 6,
+        "writing": 5,
+        "ai": 4
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -330,13 +327,13 @@
       "active": true
     },
     {
-      "id": "84b62d9ff83194a6",
-      "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
+      "id": "61252d7eca361a81",
+      "title": "7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전)",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112589",
-      "summary": "분야 : 광고/마케팅, 논문/리포트, 웹/모바일/IT, 게임/소프트웨어, 예체능/미술/음악, 대외활동/서포터즈",
-      "deadline": "2027-01-05",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=110179",
+      "summary": "분야 : 광고/마케팅, 영상/UCC/사진, 웹/모바일/IT, 예체능/미술/음악, 대외활동/서포터즈, 기타",
+      "deadline": "2027-01-15",
       "publishedAt": "",
       "careerTags": [
         "IT/소프트웨어",
@@ -350,8 +347,7 @@
         "contents",
         "media",
         "portfolio",
-        "writing",
-        "ai"
+        "writing"
       ],
       "weightedTags": {
         "frontend": 9,
@@ -361,8 +357,7 @@
         "contents": 8,
         "media": 8,
         "portfolio": 6,
-        "writing": 5,
-        "ai": 4
+        "writing": 5
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -408,37 +403,22 @@
       "active": true
     },
     {
-      "id": "61252d7eca361a81",
-      "title": "7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전)",
+      "id": "0f87f2a14ee8685f",
+      "title": "2027년 울산해양 서포터즈 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=110179",
-      "summary": "분야 : 광고/마케팅, 영상/UCC/사진, 웹/모바일/IT, 예체능/미술/음악, 대외활동/서포터즈, 기타",
-      "deadline": "2027-01-15",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112786",
+      "summary": "분야 : 대외활동/서포터즈",
+      "deadline": "2026-12-25",
       "publishedAt": "",
-      "careerTags": [
-        "IT/소프트웨어",
-        "기획/마케팅"
-      ],
+      "careerTags": [],
       "recommendationTags": [
-        "frontend",
-        "mobile",
-        "software",
         "marketing",
-        "contents",
-        "media",
-        "portfolio",
-        "writing"
+        "contents"
       ],
       "weightedTags": {
-        "frontend": 9,
-        "mobile": 9,
-        "software": 8,
         "marketing": 8,
-        "contents": 8,
-        "media": 8,
-        "portfolio": 6,
-        "writing": 5
+        "contents": 6
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -597,28 +577,29 @@
       "active": true
     },
     {
-      "id": "b52a37475bb19cd1",
-      "title": "전국건축작품자랑 공모전 2026-2027",
+      "id": "40b5c16b93507c0a",
+      "title": "봄날엔 Ai런 맛 어때 공모전",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112774",
-      "summary": "분야 : 건축/건설/인테리어",
-      "deadline": "2027-01-26",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112785",
+      "summary": "분야 : 영상/UCC/사진",
+      "deadline": "2026-12-31",
       "publishedAt": "",
       "careerTags": [
+        "IT/소프트웨어",
         "기획/마케팅"
       ],
       "recommendationTags": [
-        "environment",
-        "architecture",
-        "engineering",
-        "energy"
+        "media",
+        "contents",
+        "writing",
+        "ai"
       ],
       "weightedTags": {
-        "environment": 7,
-        "architecture": 6,
-        "engineering": 5,
-        "energy": 5
+        "media": 8,
+        "contents": 8,
+        "writing": 5,
+        "ai": 4
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -659,34 +640,26 @@
       "active": true
     },
     {
-      "id": "8dcdc2307f96065b",
-      "title": "[크리에이터클럽] 포트폴리오 뽐내기 챌린지",
+      "id": "728c80fe90382cbe",
+      "title": "2026년 전남광주통합특별시 아름다운 특별시 숲 사진 공모전",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112772",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112784",
       "summary": "분야 : 영상/UCC/사진",
-      "deadline": "2027-01-31",
+      "deadline": "2026-12-13",
       "publishedAt": "",
-      "careerTags": [],
+      "careerTags": [
+        "기획/마케팅"
+      ],
       "recommendationTags": [
-        "marketing",
-        "contents",
-        "investment",
         "media",
-        "design",
-        "ux",
-        "writing",
-        "portfolio"
+        "contents",
+        "writing"
       ],
       "weightedTags": {
-        "marketing": 8,
-        "contents": 8,
-        "investment": 8,
         "media": 8,
-        "design": 8,
-        "ux": 7,
-        "writing": 5,
-        "portfolio": 5
+        "contents": 8,
+        "writing": 5
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -715,6 +688,75 @@
       "weightedTags": {
         "marketing": 8,
         "contents": 6
+      },
+      "recommendationType": "competition",
+      "recommendationCat": "project",
+      "baseWeight": 7,
+      "recommendedGrades": [
+        2,
+        3
+      ],
+      "taggedBy": "keyword",
+      "active": true
+    },
+    {
+      "id": "b52a37475bb19cd1",
+      "title": "전국건축작품자랑 공모전 2026-2027",
+      "type": "공모전",
+      "source": "위비티",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112774",
+      "summary": "분야 : 건축/건설/인테리어",
+      "deadline": "2027-01-26",
+      "publishedAt": "",
+      "careerTags": [
+        "기획/마케팅"
+      ],
+      "recommendationTags": [
+        "environment",
+        "architecture",
+        "engineering",
+        "energy"
+      ],
+      "weightedTags": {
+        "environment": 7,
+        "architecture": 6,
+        "engineering": 5,
+        "energy": 5
+      },
+      "recommendationType": "competition",
+      "recommendationCat": "project",
+      "baseWeight": 7,
+      "recommendedGrades": [
+        2,
+        3
+      ],
+      "taggedBy": "keyword",
+      "active": true
+    },
+    {
+      "id": "663522cb95e9702e",
+      "title": "[단정] 콘텐츠 크리에이터 서포터즈 1기 모집 (내용수정)",
+      "type": "공모전",
+      "source": "위비티",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112748",
+      "summary": "분야 : 대외활동/서포터즈",
+      "deadline": "2026-12-12",
+      "publishedAt": "",
+      "careerTags": [
+        "기획/마케팅",
+        "언론고시 (기자/PD)"
+      ],
+      "recommendationTags": [
+        "marketing",
+        "contents",
+        "media",
+        "writing"
+      ],
+      "weightedTags": {
+        "marketing": 8,
+        "contents": 8,
+        "media": 8,
+        "writing": 5
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -759,16 +801,15 @@
       "active": true
     },
     {
-      "id": "663522cb95e9702e",
-      "title": "[단정] 콘텐츠 크리에이터 서포터즈 1기 모집 (내용수정)",
+      "id": "0565f7c7063bacd7",
+      "title": "국립세계문자박물관 모우먼트(MoWment) 기자단 2기 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112748",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112737",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-12",
+      "deadline": "2026-12-27",
       "publishedAt": "",
       "careerTags": [
-        "기획/마케팅",
         "언론고시 (기자/PD)"
       ],
       "recommendationTags": [
@@ -836,27 +877,41 @@
       "active": true
     },
     {
-      "id": "0565f7c7063bacd7",
-      "title": "국립세계문자박물관 모우먼트(MoWment) 기자단 2기 모집",
+      "id": "38b89fb05341a8bf",
+      "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112737",
-      "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-27",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112732",
+      "summary": "분야 : 광고/마케팅, 영상/UCC/사진, 웹/모바일/IT, 예체능/미술/음악, 대외활동/서포터즈",
+      "deadline": "2026-12-13",
       "publishedAt": "",
       "careerTags": [
-        "언론고시 (기자/PD)"
+        "IT/소프트웨어",
+        "기획/마케팅",
+        "금융/은행"
       ],
       "recommendationTags": [
+        "frontend",
+        "mobile",
+        "software",
         "marketing",
         "contents",
+        "finance",
         "media",
+        "economics",
+        "portfolio",
         "writing"
       ],
       "weightedTags": {
+        "frontend": 9,
+        "mobile": 9,
+        "software": 8,
         "marketing": 8,
         "contents": 8,
+        "finance": 8,
         "media": 8,
+        "economics": 7,
+        "portfolio": 6,
         "writing": 5
       },
       "recommendationType": "competition",
@@ -995,26 +1050,28 @@
       "active": true
     },
     {
-      "id": "b5632343e6ec8749",
-      "title": "닭도리탕은 도리당 연말 사진리뷰 공모전",
+      "id": "bc718430def537b4",
+      "title": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112717",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112723",
       "summary": "분야 : 영상/UCC/사진",
-      "deadline": "2026-12-31",
+      "deadline": "2027-01-10",
       "publishedAt": "",
       "careerTags": [
-        "기획/마케팅"
+        "IT/소프트웨어"
       ],
       "recommendationTags": [
         "media",
         "contents",
-        "writing"
+        "writing",
+        "ai"
       ],
       "weightedTags": {
         "media": 8,
         "contents": 8,
-        "writing": 5
+        "writing": 5,
+        "ai": 4
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -1073,24 +1130,26 @@
       "active": true
     },
     {
-      "id": "2f1d6f338c1ab900",
-      "title": "해양안전 마일리지앱 서비스기획 공모전",
+      "id": "b5632343e6ec8749",
+      "title": "닭도리탕은 도리당 연말 사진리뷰 공모전",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112711",
-      "summary": "분야 : 기획/아이디어",
-      "deadline": "2026-12-15",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112717",
+      "summary": "분야 : 영상/UCC/사진",
+      "deadline": "2026-12-31",
       "publishedAt": "",
       "careerTags": [
         "기획/마케팅"
       ],
       "recommendationTags": [
-        "mobile",
-        "software"
+        "media",
+        "contents",
+        "writing"
       ],
       "weightedTags": {
-        "mobile": 9,
-        "software": 8
+        "media": 8,
+        "contents": 8,
+        "writing": 5
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -1131,22 +1190,24 @@
       "active": true
     },
     {
-      "id": "cceeca7f2a4b6ae9",
-      "title": "캠퍼스 불편수집소 대학생 창업 아이디어 공모전",
+      "id": "2f1d6f338c1ab900",
+      "title": "해양안전 마일리지앱 서비스기획 공모전",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112710",
-      "summary": "분야 : 취업/창업",
-      "deadline": "2027-01-29",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112711",
+      "summary": "분야 : 기획/아이디어",
+      "deadline": "2026-12-15",
       "publishedAt": "",
       "careerTags": [
         "기획/마케팅"
       ],
       "recommendationTags": [
-        "startup"
+        "mobile",
+        "software"
       ],
       "weightedTags": {
-        "startup": 7
+        "mobile": 9,
+        "software": 8
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -1189,30 +1250,22 @@
       "active": true
     },
     {
-      "id": "843f1be357d57561",
-      "title": "롯데 디자인 챌린지 2027",
+      "id": "cceeca7f2a4b6ae9",
+      "title": "캠퍼스 불편수집소 대학생 창업 아이디어 공모전",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112709",
-      "summary": "분야 : 디자인/캐릭터/웹툰",
-      "deadline": "2027-02-03",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112710",
+      "summary": "분야 : 취업/창업",
+      "deadline": "2027-01-29",
       "publishedAt": "",
       "careerTags": [
-        "패션/의류"
+        "기획/마케팅"
       ],
       "recommendationTags": [
-        "frontend",
-        "software",
-        "design",
-        "ux",
-        "portfolio"
+        "startup"
       ],
       "weightedTags": {
-        "frontend": 9,
-        "software": 8,
-        "design": 8,
-        "ux": 7,
-        "portfolio": 6
+        "startup": 7
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -1350,22 +1403,26 @@
       "active": true
     },
     {
-      "id": "bfe5cb742c206fa2",
-      "title": "[조달청] 2026년 3차 혁신제품 스카우터 데모데이 국민평가단(대면) 모집",
+      "id": "32b50a63c0ddaf1f",
+      "title": "[인사혁신처] 국민추천제 개편 누리집 탐정단 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112593",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112587",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-08",
+      "deadline": "2027-01-31",
       "publishedAt": "",
       "careerTags": [],
       "recommendationTags": [
         "marketing",
-        "contents"
+        "hr",
+        "contents",
+        "management"
       ],
       "weightedTags": {
         "marketing": 8,
-        "contents": 6
+        "hr": 7,
+        "contents": 6,
+        "management": 5
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -1412,26 +1469,22 @@
       "active": true
     },
     {
-      "id": "32b50a63c0ddaf1f",
-      "title": "[인사혁신처] 국민추천제 개편 누리집 탐정단 모집",
+      "id": "c5de360eea04e169",
+      "title": "[UNIQLO] GLOBAL MANAGEMENT PROGRAM 2027",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112587",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112583",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2027-01-31",
+      "deadline": "2027-02-28",
       "publishedAt": "",
       "careerTags": [],
       "recommendationTags": [
         "marketing",
-        "hr",
-        "contents",
-        "management"
+        "contents"
       ],
       "weightedTags": {
         "marketing": 8,
-        "hr": 7,
-        "contents": 6,
-        "management": 5
+        "contents": 6
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -1481,13 +1534,13 @@
       "active": true
     },
     {
-      "id": "c5de360eea04e169",
-      "title": "[UNIQLO] GLOBAL MANAGEMENT PROGRAM 2027",
+      "id": "94223ee43464bfbb",
+      "title": "2027년 제10기 포천시 SNS 서포터즈 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112583",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112580",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2027-02-28",
+      "deadline": "2026-12-10",
       "publishedAt": "",
       "careerTags": [],
       "recommendationTags": [
@@ -1541,13 +1594,13 @@
       "active": true
     },
     {
-      "id": "94223ee43464bfbb",
-      "title": "2027년 제10기 포천시 SNS 서포터즈 모집",
+      "id": "411ee075f29ccc73",
+      "title": "2027년 용인시처인장애인복지관 홍보서포터즈 7기 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112580",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112571",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-10",
+      "deadline": "2026-12-25",
       "publishedAt": "",
       "careerTags": [],
       "recommendationTags": [
@@ -1601,13 +1654,13 @@
       "active": true
     },
     {
-      "id": "411ee075f29ccc73",
-      "title": "2027년 용인시처인장애인복지관 홍보서포터즈 7기 모집",
+      "id": "2085c857fca29eca",
+      "title": "[데이즈온] 건강·뷰티 서포터즈 1기 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112571",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112566",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-25",
+      "deadline": "2026-12-13",
       "publishedAt": "",
       "careerTags": [],
       "recommendationTags": [
@@ -1661,22 +1714,29 @@
       "active": true
     },
     {
-      "id": "2085c857fca29eca",
-      "title": "[데이즈온] 건강·뷰티 서포터즈 1기 모집",
+      "id": "4392a91fb4f92e0f",
+      "title": "[아모레퍼시픽] 에스트라 대학생 콘텐츠 크리에이터 A마스터 9기 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112566",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112553",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-13",
+      "deadline": "2026-12-20",
       "publishedAt": "",
-      "careerTags": [],
+      "careerTags": [
+        "기획/마케팅",
+        "언론고시 (기자/PD)"
+      ],
       "recommendationTags": [
         "marketing",
-        "contents"
+        "contents",
+        "media",
+        "writing"
       ],
       "weightedTags": {
         "marketing": 8,
-        "contents": 6
+        "contents": 8,
+        "media": 8,
+        "writing": 5
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -1722,29 +1782,22 @@
       "active": true
     },
     {
-      "id": "4392a91fb4f92e0f",
-      "title": "[아모레퍼시픽] 에스트라 대학생 콘텐츠 크리에이터 A마스터 9기 모집",
+      "id": "69da4af7cd6db376",
+      "title": "2027 경상북도 SNS 서포터즈 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112553",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112543",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-20",
+      "deadline": "2026-12-13",
       "publishedAt": "",
-      "careerTags": [
-        "기획/마케팅",
-        "언론고시 (기자/PD)"
-      ],
+      "careerTags": [],
       "recommendationTags": [
         "marketing",
-        "contents",
-        "media",
-        "writing"
+        "contents"
       ],
       "weightedTags": {
         "marketing": 8,
-        "contents": 8,
-        "media": 8,
-        "writing": 5
+        "contents": 6
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -1789,13 +1842,13 @@
       "active": true
     },
     {
-      "id": "69da4af7cd6db376",
-      "title": "2027 경상북도 SNS 서포터즈 모집",
+      "id": "5b350f35cf75e240",
+      "title": "국회의원 김영환 청년명예보좌관 1기 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112543",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112434",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-13",
+      "deadline": "2026-12-11",
       "publishedAt": "",
       "careerTags": [],
       "recommendationTags": [
@@ -1850,13 +1903,13 @@
       "active": true
     },
     {
-      "id": "5b350f35cf75e240",
-      "title": "국회의원 김영환 청년명예보좌관 1기 모집",
+      "id": "a3c39730b587dcc6",
+      "title": "국회의원 주진우 청년 명예보좌관 4기 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112434",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112149",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-11",
+      "deadline": "2026-12-13",
       "publishedAt": "",
       "careerTags": [],
       "recommendationTags": [
@@ -1915,26 +1968,24 @@
       "active": true
     },
     {
-      "id": "92839d03c58f6363",
-      "title": "한국철강협회 대학생 철강 홍보 서포터즈 철크크(철강 크리에이터 크루) 1기 모집",
+      "id": "d6f7da438c799f95",
+      "title": "[CCOMA] 여성 패션 브랜드 꼼마 앰버서더·서포터즈 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112426",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=110894",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-08",
+      "deadline": "2026-12-31",
       "publishedAt": "",
-      "careerTags": [],
+      "careerTags": [
+        "패션/의류"
+      ],
       "recommendationTags": [
         "marketing",
-        "contents",
-        "media",
-        "writing"
+        "contents"
       ],
       "weightedTags": {
         "marketing": 8,
-        "contents": 8,
-        "media": 8,
-        "writing": 5
+        "contents": 6
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -1987,28 +2038,24 @@
       "active": true
     },
     {
-      "id": "315f6bdd3cb30439",
-      "title": "수원시 2027 e수원뉴스 시민기자 모집",
+      "id": "7b157637976b1b1a",
+      "title": "[THUMB] 남성 패션 브랜드 덤 앰버서더·서포터즈 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112309",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=110893",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-08",
+      "deadline": "2026-12-31",
       "publishedAt": "",
       "careerTags": [
-        "언론고시 (기자/PD)"
+        "패션/의류"
       ],
       "recommendationTags": [
         "marketing",
-        "contents",
-        "media",
-        "writing"
+        "contents"
       ],
       "weightedTags": {
         "marketing": 8,
-        "contents": 8,
-        "media": 8,
-        "writing": 5
+        "contents": 6
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -2047,22 +2094,28 @@
       "active": true
     },
     {
-      "id": "a3c39730b587dcc6",
-      "title": "국회의원 주진우 청년 명예보좌관 4기 모집",
+      "id": "f77cc781148326fa",
+      "title": "수원시청소년청년재단 홍보 기자단 1기 추가모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112149",
-      "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-13",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=110233",
+      "summary": "분야 : 기타",
+      "deadline": "2026-12-31",
       "publishedAt": "",
-      "careerTags": [],
+      "careerTags": [
+        "언론고시 (기자/PD)"
+      ],
       "recommendationTags": [
         "marketing",
-        "contents"
+        "contents",
+        "media",
+        "writing"
       ],
       "weightedTags": {
         "marketing": 8,
-        "contents": 6
+        "contents": 8,
+        "media": 8,
+        "writing": 5
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -2112,13 +2165,13 @@
       "active": true
     },
     {
-      "id": "47c5726c27a4dc01",
-      "title": "편지쓰기 캠페인 - 공익제보자를 응원해 주세요!",
+      "id": "f84d7911e5633efd",
+      "title": "2026 더불어민주당 은평구(을) 대학생위원회 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112118",
-      "summary": "분야 : 봉사활동",
-      "deadline": "2026-12-08",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=110141",
+      "summary": "분야 : 대외활동/서포터즈",
+      "deadline": "2026-12-31",
       "publishedAt": "",
       "careerTags": [],
       "recommendationTags": [
@@ -2172,24 +2225,29 @@
       "active": true
     },
     {
-      "id": "d6f7da438c799f95",
-      "title": "[CCOMA] 여성 패션 브랜드 꼼마 앰버서더·서포터즈 모집",
+      "id": "57ace146c328c5f8",
+      "title": "2026 도외 유튜버 대상 제주 장기체류 콘텐츠 제작 지원",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=110894",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=109446",
       "summary": "분야 : 대외활동/서포터즈",
       "deadline": "2026-12-31",
       "publishedAt": "",
       "careerTags": [
-        "패션/의류"
+        "기획/마케팅",
+        "언론고시 (기자/PD)"
       ],
       "recommendationTags": [
         "marketing",
-        "contents"
+        "contents",
+        "media",
+        "writing"
       ],
       "weightedTags": {
         "marketing": 8,
-        "contents": 6
+        "contents": 8,
+        "media": 8,
+        "writing": 5
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -2233,17 +2291,15 @@
       "active": true
     },
     {
-      "id": "7b157637976b1b1a",
-      "title": "[THUMB] 남성 패션 브랜드 덤 앰버서더·서포터즈 모집",
+      "id": "4aea4dfe0c09f01e",
+      "title": "2026 더불어민주당 노원구(갑) 대학생위원회 신규위원 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=110893",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=109310",
       "summary": "분야 : 대외활동/서포터즈",
       "deadline": "2026-12-31",
       "publishedAt": "",
-      "careerTags": [
-        "패션/의류"
-      ],
+      "careerTags": [],
       "recommendationTags": [
         "marketing",
         "contents"
@@ -2299,28 +2355,22 @@
       "active": true
     },
     {
-      "id": "f77cc781148326fa",
-      "title": "수원시청소년청년재단 홍보 기자단 1기 추가모집",
+      "id": "577608796cb127c3",
+      "title": "2026년 건설안전 국민감시단 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=110233",
-      "summary": "분야 : 기타",
-      "deadline": "2026-12-31",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=106515",
+      "summary": "분야 : 대외활동/서포터즈",
+      "deadline": "2026-12-13",
       "publishedAt": "",
-      "careerTags": [
-        "언론고시 (기자/PD)"
-      ],
+      "careerTags": [],
       "recommendationTags": [
         "marketing",
-        "contents",
-        "media",
-        "writing"
+        "contents"
       ],
       "weightedTags": {
         "marketing": 8,
-        "contents": 8,
-        "media": 8,
-        "writing": 5
+        "contents": 6
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -2370,34 +2420,6 @@
       "active": true
     },
     {
-      "id": "f84d7911e5633efd",
-      "title": "2026 더불어민주당 은평구(을) 대학생위원회 모집",
-      "type": "공모전",
-      "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=110141",
-      "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-31",
-      "publishedAt": "",
-      "careerTags": [],
-      "recommendationTags": [
-        "marketing",
-        "contents"
-      ],
-      "weightedTags": {
-        "marketing": 8,
-        "contents": 6
-      },
-      "recommendationType": "competition",
-      "recommendationCat": "project",
-      "baseWeight": 7,
-      "recommendedGrades": [
-        2,
-        3
-      ],
-      "taggedBy": "keyword",
-      "active": true
-    },
-    {
       "id": "8ec8cbdc1dc2079b",
       "title": "2027 제17회 DB보험 금융 공모전 (IFC)",
       "type": "공모전",
@@ -2415,101 +2437,6 @@
       ],
       "weightedTags": {
         "finance": 8
-      },
-      "recommendationType": "competition",
-      "recommendationCat": "project",
-      "baseWeight": 7,
-      "recommendedGrades": [
-        2,
-        3
-      ],
-      "taggedBy": "keyword",
-      "active": true
-    },
-    {
-      "id": "57ace146c328c5f8",
-      "title": "2026 도외 유튜버 대상 제주 장기체류 콘텐츠 제작 지원",
-      "type": "공모전",
-      "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=109446",
-      "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-31",
-      "publishedAt": "",
-      "careerTags": [
-        "기획/마케팅",
-        "언론고시 (기자/PD)"
-      ],
-      "recommendationTags": [
-        "marketing",
-        "contents",
-        "media",
-        "writing"
-      ],
-      "weightedTags": {
-        "marketing": 8,
-        "contents": 8,
-        "media": 8,
-        "writing": 5
-      },
-      "recommendationType": "competition",
-      "recommendationCat": "project",
-      "baseWeight": 7,
-      "recommendedGrades": [
-        2,
-        3
-      ],
-      "taggedBy": "keyword",
-      "active": true
-    },
-    {
-      "id": "89da5482e8bc676f",
-      "title": "2026년 전북특별자치도 도민정책 아이디어 공모전",
-      "type": "공모전",
-      "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112633",
-      "summary": "분야 : 기획/아이디어",
-      "deadline": "2026-12-08",
-      "publishedAt": "",
-      "careerTags": [
-        "기획/마케팅",
-        "공기업 (NCS)",
-        "로스쿨 (법조인)"
-      ],
-      "recommendationTags": [
-        "public",
-        "ncs"
-      ],
-      "weightedTags": {
-        "public": 8,
-        "ncs": 6
-      },
-      "recommendationType": "competition",
-      "recommendationCat": "project",
-      "baseWeight": 7,
-      "recommendedGrades": [
-        2,
-        3
-      ],
-      "taggedBy": "keyword",
-      "active": true
-    },
-    {
-      "id": "4aea4dfe0c09f01e",
-      "title": "2026 더불어민주당 노원구(갑) 대학생위원회 신규위원 모집",
-      "type": "공모전",
-      "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=109310",
-      "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-31",
-      "publishedAt": "",
-      "careerTags": [],
-      "recommendationTags": [
-        "marketing",
-        "contents"
-      ],
-      "weightedTags": {
-        "marketing": 8,
-        "contents": 6
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -2546,34 +2473,6 @@
         "contents": 8,
         "writing": 5,
         "ai": 4
-      },
-      "recommendationType": "competition",
-      "recommendationCat": "project",
-      "baseWeight": 7,
-      "recommendedGrades": [
-        2,
-        3
-      ],
-      "taggedBy": "keyword",
-      "active": true
-    },
-    {
-      "id": "577608796cb127c3",
-      "title": "2026년 건설안전 국민감시단 모집",
-      "type": "공모전",
-      "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=106515",
-      "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-13",
-      "publishedAt": "",
-      "careerTags": [],
-      "recommendationTags": [
-        "marketing",
-        "contents"
-      ],
-      "weightedTags": {
-        "marketing": 8,
-        "contents": 6
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -2889,44 +2788,6 @@
         "media": 8,
         "contents": 8,
         "writing": 5
-      },
-      "recommendationType": "competition",
-      "recommendationCat": "project",
-      "baseWeight": 7,
-      "recommendedGrades": [
-        2,
-        3
-      ],
-      "taggedBy": "keyword",
-      "active": true
-    },
-    {
-      "id": "2b7a2a1458cceef7",
-      "title": "2026 삼색이수 브랜드 홍보 AI 숏폼 영상 공모전 (내용 수정)",
-      "type": "공모전",
-      "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112572",
-      "summary": "분야 : 영상/UCC/사진",
-      "deadline": "2026-12-08",
-      "publishedAt": "",
-      "careerTags": [
-        "IT/소프트웨어",
-        "기획/마케팅",
-        "패션/의류"
-      ],
-      "recommendationTags": [
-        "marketing",
-        "contents",
-        "media",
-        "writing",
-        "ai"
-      ],
-      "weightedTags": {
-        "marketing": 8,
-        "contents": 8,
-        "media": 8,
-        "writing": 5,
-        "ai": 4
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -3677,45 +3538,6 @@
       },
       "recommendationType": "competition",
       "recommendationCat": "lang",
-      "baseWeight": 7,
-      "recommendedGrades": [
-        2,
-        3
-      ],
-      "taggedBy": "keyword",
-      "active": true
-    },
-    {
-      "id": "040c5c3f6325d28a",
-      "title": "시화방조제 자전거 디자인 태양광 사진 공모전",
-      "type": "공모전",
-      "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112320",
-      "summary": "분야 : 영상/UCC/사진",
-      "deadline": "2026-12-08",
-      "publishedAt": "",
-      "careerTags": [
-        "기획/마케팅",
-        "패션/의류"
-      ],
-      "recommendationTags": [
-        "media",
-        "contents",
-        "design",
-        "ux",
-        "writing",
-        "portfolio"
-      ],
-      "weightedTags": {
-        "media": 8,
-        "contents": 8,
-        "design": 8,
-        "ux": 7,
-        "writing": 5,
-        "portfolio": 5
-      },
-      "recommendationType": "competition",
-      "recommendationCat": "project",
       "baseWeight": 7,
       "recommendedGrades": [
         2,
@@ -4605,6 +4427,46 @@
         "media": 8,
         "contents": 8,
         "writing": 5
+      },
+      "recommendationType": "competition",
+      "recommendationCat": "project",
+      "baseWeight": 7,
+      "recommendedGrades": [
+        2,
+        3
+      ],
+      "taggedBy": "keyword",
+      "active": true
+    },
+    {
+      "id": "8dcdc2307f96065b",
+      "title": "[삭제] [크리에이터클럽] 포트폴리오 뽐내기 챌린지",
+      "type": "공모전",
+      "source": "위비티",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112772",
+      "summary": "분야 :",
+      "deadline": "2026-12-09",
+      "publishedAt": "",
+      "careerTags": [],
+      "recommendationTags": [
+        "marketing",
+        "contents",
+        "investment",
+        "media",
+        "design",
+        "ux",
+        "writing",
+        "portfolio"
+      ],
+      "weightedTags": {
+        "marketing": 8,
+        "contents": 8,
+        "investment": 8,
+        "media": 8,
+        "design": 8,
+        "ux": 7,
+        "writing": 5,
+        "portfolio": 5
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
