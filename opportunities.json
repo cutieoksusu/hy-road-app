@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T09:16:35.339Z",
+  "generatedAt": "2026-12-13T07:24:46.193Z",
   "source": "github-actions-static-json",
-  "itemCount": 122,
+  "itemCount": 127,
   "items": [
     {
       "id": "68d906314f08091b",
@@ -580,6 +580,66 @@
       "active": true
     },
     {
+      "id": "7d917e9696fa235b",
+      "title": "제6회 전국 장애-비장애 대학(원)생 창업경진대회",
+      "type": "공모전",
+      "source": "위비티",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112862",
+      "summary": "분야 : 취업/창업",
+      "deadline": "2027-01-10",
+      "publishedAt": "",
+      "careerTags": [],
+      "recommendationTags": [
+        "startup"
+      ],
+      "weightedTags": {
+        "startup": 7
+      },
+      "recommendationType": "competition",
+      "recommendationCat": "project",
+      "baseWeight": 7,
+      "recommendedGrades": [
+        2,
+        3
+      ],
+      "taggedBy": "keyword",
+      "active": true
+    },
+    {
+      "id": "7762d8a4dbfa4592",
+      "title": "제3기 부산시 어린이기자단 모집",
+      "type": "공모전",
+      "source": "위비티",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112824",
+      "summary": "분야 : 대외활동/서포터즈",
+      "deadline": "2026-12-31",
+      "publishedAt": "",
+      "careerTags": [
+        "언론고시 (기자/PD)"
+      ],
+      "recommendationTags": [
+        "marketing",
+        "contents",
+        "media",
+        "writing"
+      ],
+      "weightedTags": {
+        "marketing": 8,
+        "contents": 8,
+        "media": 8,
+        "writing": 5
+      },
+      "recommendationType": "competition",
+      "recommendationCat": "project",
+      "baseWeight": 7,
+      "recommendedGrades": [
+        2,
+        3
+      ],
+      "taggedBy": "keyword",
+      "active": true
+    },
+    {
       "id": "a8bfdcad77e95d7d",
       "title": "무신사 스튜디오 대학생 AI 브랜드 필름 공모전",
       "type": "공모전",
@@ -618,21 +678,25 @@
       "active": true
     },
     {
-      "id": "c0c1b7a35f857fac",
-      "title": "[GIORDANO] 2027 GIO CREW 모집",
+      "id": "286a873f3ed67e97",
+      "title": "NH농협은행 대학생홍보대사 N돌핀 15기 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112821",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112822",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-31",
+      "deadline": "2027-01-03",
       "publishedAt": "",
-      "careerTags": [],
+      "careerTags": [
+        "금융/은행"
+      ],
       "recommendationTags": [
         "marketing",
+        "finance",
         "contents"
       ],
       "weightedTags": {
         "marketing": 8,
+        "finance": 8,
         "contents": 6
       },
       "recommendationType": "competition",
@@ -678,6 +742,68 @@
       "active": true
     },
     {
+      "id": "c0c1b7a35f857fac",
+      "title": "[GIORDANO] 2027 GIO CREW 모집",
+      "type": "공모전",
+      "source": "위비티",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112821",
+      "summary": "분야 : 대외활동/서포터즈",
+      "deadline": "2026-12-31",
+      "publishedAt": "",
+      "careerTags": [],
+      "recommendationTags": [
+        "marketing",
+        "contents"
+      ],
+      "weightedTags": {
+        "marketing": 8,
+        "contents": 6
+      },
+      "recommendationType": "competition",
+      "recommendationCat": "project",
+      "baseWeight": 7,
+      "recommendedGrades": [
+        2,
+        3
+      ],
+      "taggedBy": "keyword",
+      "active": true
+    },
+    {
+      "id": "5680cf54c5f0050e",
+      "title": "한국토지주택공사(LH) 신도시 혁신 아이디어 공모전",
+      "type": "공모전",
+      "source": "위비티",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112819",
+      "summary": "분야 : 건축/건설/인테리어",
+      "deadline": "2027-01-22",
+      "publishedAt": "",
+      "careerTags": [
+        "기획/마케팅"
+      ],
+      "recommendationTags": [
+        "environment",
+        "architecture",
+        "engineering",
+        "energy"
+      ],
+      "weightedTags": {
+        "environment": 7,
+        "architecture": 6,
+        "engineering": 5,
+        "energy": 5
+      },
+      "recommendationType": "competition",
+      "recommendationCat": "project",
+      "baseWeight": 7,
+      "recommendedGrades": [
+        2,
+        3
+      ],
+      "taggedBy": "keyword",
+      "active": true
+    },
+    {
       "id": "79577a31cff6d86d",
       "title": "[꼬박꼬밥] 꼬밥 서포터즈 모집",
       "type": "공모전",
@@ -685,6 +811,64 @@
       "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112797",
       "summary": "분야 : 대외활동/서포터즈",
       "deadline": "2026-12-17",
+      "publishedAt": "",
+      "careerTags": [],
+      "recommendationTags": [
+        "marketing",
+        "contents"
+      ],
+      "weightedTags": {
+        "marketing": 8,
+        "contents": 6
+      },
+      "recommendationType": "competition",
+      "recommendationCat": "project",
+      "baseWeight": 7,
+      "recommendedGrades": [
+        2,
+        3
+      ],
+      "taggedBy": "keyword",
+      "active": true
+    },
+    {
+      "id": "1b3f5051c8a9cf6f",
+      "title": "AI 온이음 DREAM 챌린지 - AI 경진대회",
+      "type": "공모전",
+      "source": "위비티",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112818",
+      "summary": "분야 : 게임/소프트웨어",
+      "deadline": "2026-12-31",
+      "publishedAt": "",
+      "careerTags": [
+        "IT/소프트웨어"
+      ],
+      "recommendationTags": [
+        "ai",
+        "software"
+      ],
+      "weightedTags": {
+        "ai": 8,
+        "software": 6
+      },
+      "recommendationType": "competition",
+      "recommendationCat": "project",
+      "baseWeight": 7,
+      "recommendedGrades": [
+        2,
+        3
+      ],
+      "taggedBy": "keyword",
+      "active": true
+    },
+    {
+      "id": "c3bf1ff6e05a5ba6",
+      "title": "닥터오라클 인스타그램 서포터즈 1기 모집",
+      "type": "공모전",
+      "source": "위비티",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112793",
+      "summary": "분야 : 대외활동/서포터즈",
+      "deadline": "2026-12-21",
       "publishedAt": "",
       "careerTags": [],
       "recommendationTags": [
@@ -741,13 +925,13 @@
       "active": true
     },
     {
-      "id": "c3bf1ff6e05a5ba6",
-      "title": "닥터오라클 인스타그램 서포터즈 1기 모집",
+      "id": "0f87f2a14ee8685f",
+      "title": "2027년 울산해양 서포터즈 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112793",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112786",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-21",
+      "deadline": "2026-12-25",
       "publishedAt": "",
       "careerTags": [],
       "recommendationTags": [
@@ -806,13 +990,13 @@
       "active": true
     },
     {
-      "id": "0f87f2a14ee8685f",
-      "title": "2027년 울산해양 서포터즈 모집",
+      "id": "bca345437f6c3f3c",
+      "title": "2027 충청 유니버시아드대회 대학생 서포터즈 [제4기 2027유니크루] 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112786",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112765",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-25",
+      "deadline": "2026-12-19",
       "publishedAt": "",
       "careerTags": [],
       "recommendationTags": [
@@ -865,13 +1049,13 @@
       "active": true
     },
     {
-      "id": "bca345437f6c3f3c",
-      "title": "2027 충청 유니버시아드대회 대학생 서포터즈 [제4기 2027유니크루] 모집",
+      "id": "96c6c0e43c5a6678",
+      "title": "사옹원 소비자패널 마마 24기 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112765",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112762",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-19",
+      "deadline": "2026-12-20",
       "publishedAt": "",
       "careerTags": [],
       "recommendationTags": [
@@ -929,13 +1113,13 @@
       "active": true
     },
     {
-      "id": "96c6c0e43c5a6678",
-      "title": "사옹원 소비자패널 마마 24기 모집",
+      "id": "031931e49aab5217",
+      "title": "2027년 제12대 금천구 청소년의회 의원 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112762",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112751",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-20",
+      "deadline": "2026-12-17",
       "publishedAt": "",
       "careerTags": [],
       "recommendationTags": [
@@ -992,66 +1176,6 @@
       "active": true
     },
     {
-      "id": "031931e49aab5217",
-      "title": "2027년 제12대 금천구 청소년의회 의원 모집",
-      "type": "공모전",
-      "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112751",
-      "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-17",
-      "publishedAt": "",
-      "careerTags": [],
-      "recommendationTags": [
-        "marketing",
-        "contents"
-      ],
-      "weightedTags": {
-        "marketing": 8,
-        "contents": 6
-      },
-      "recommendationType": "competition",
-      "recommendationCat": "project",
-      "baseWeight": 7,
-      "recommendedGrades": [
-        2,
-        3
-      ],
-      "taggedBy": "keyword",
-      "active": true
-    },
-    {
-      "id": "728c80fe90382cbe",
-      "title": "2026년 전남광주통합특별시 아름다운 특별시 숲 사진 공모전",
-      "type": "공모전",
-      "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112784",
-      "summary": "분야 : 영상/UCC/사진",
-      "deadline": "2026-12-13",
-      "publishedAt": "",
-      "careerTags": [
-        "기획/마케팅"
-      ],
-      "recommendationTags": [
-        "media",
-        "contents",
-        "writing"
-      ],
-      "weightedTags": {
-        "media": 8,
-        "contents": 8,
-        "writing": 5
-      },
-      "recommendationType": "competition",
-      "recommendationCat": "project",
-      "baseWeight": 7,
-      "recommendedGrades": [
-        2,
-        3
-      ],
-      "taggedBy": "keyword",
-      "active": true
-    },
-    {
       "id": "0565f7c7063bacd7",
       "title": "국립세계문자박물관 모우먼트(MoWment) 기자단 2기 모집",
       "type": "공모전",
@@ -1086,28 +1210,26 @@
       "active": true
     },
     {
-      "id": "b52a37475bb19cd1",
-      "title": "전국건축작품자랑 공모전 2026-2027",
+      "id": "728c80fe90382cbe",
+      "title": "2026년 전남광주통합특별시 아름다운 특별시 숲 사진 공모전",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112774",
-      "summary": "분야 : 건축/건설/인테리어",
-      "deadline": "2027-01-26",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112784",
+      "summary": "분야 : 영상/UCC/사진",
+      "deadline": "2026-12-13",
       "publishedAt": "",
       "careerTags": [
         "기획/마케팅"
       ],
       "recommendationTags": [
-        "environment",
-        "architecture",
-        "engineering",
-        "energy"
+        "media",
+        "contents",
+        "writing"
       ],
       "weightedTags": {
-        "environment": 7,
-        "architecture": 6,
-        "engineering": 5,
-        "energy": 5
+        "media": 8,
+        "contents": 8,
+        "writing": 5
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -1168,26 +1290,28 @@
       "active": true
     },
     {
-      "id": "9265b6380ecd3d73",
-      "title": "[자뎅] 2026 까페모리 대학생 말차 숏폼 영상 공모전",
+      "id": "b52a37475bb19cd1",
+      "title": "전국건축작품자랑 공모전 2026-2027",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112771",
-      "summary": "분야 : 영상/UCC/사진",
-      "deadline": "2026-12-27",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112774",
+      "summary": "분야 : 건축/건설/인테리어",
+      "deadline": "2027-01-26",
       "publishedAt": "",
       "careerTags": [
         "기획/마케팅"
       ],
       "recommendationTags": [
-        "media",
-        "contents",
-        "writing"
+        "environment",
+        "architecture",
+        "engineering",
+        "energy"
       ],
       "weightedTags": {
-        "media": 8,
-        "contents": 8,
-        "writing": 5
+        "environment": 7,
+        "architecture": 6,
+        "engineering": 5,
+        "energy": 5
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -1232,36 +1356,26 @@
       "active": true
     },
     {
-      "id": "627158ba29cc58aa",
-      "title": "커뮤니버시티 AI 공모전 (우리 삶 속의 열린 대학, AI로 보고 듣고 디자인 하다)",
+      "id": "9265b6380ecd3d73",
+      "title": "[자뎅] 2026 까페모리 대학생 말차 숏폼 영상 공모전",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112766",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112771",
       "summary": "분야 : 영상/UCC/사진",
-      "deadline": "2026-12-22",
+      "deadline": "2026-12-27",
       "publishedAt": "",
       "careerTags": [
-        "IT/소프트웨어",
-        "기획/마케팅",
-        "패션/의류"
+        "기획/마케팅"
       ],
       "recommendationTags": [
         "media",
         "contents",
-        "design",
-        "ux",
-        "writing",
-        "portfolio",
-        "ai"
+        "writing"
       ],
       "weightedTags": {
         "media": 8,
         "contents": 8,
-        "design": 8,
-        "ux": 7,
-        "writing": 5,
-        "portfolio": 5,
-        "ai": 4
+        "writing": 5
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -1302,26 +1416,35 @@
       "active": true
     },
     {
-      "id": "933752738b2dc54b",
-      "title": "제1회 착한전국꽃배달 AI CM송 SNS 홍보 공모전",
+      "id": "627158ba29cc58aa",
+      "title": "커뮤니버시티 AI 공모전 (우리 삶 속의 열린 대학, AI로 보고 듣고 디자인 하다)",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112755",
-      "summary": "분야 : 광고/마케팅",
-      "deadline": "2027-01-10",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112766",
+      "summary": "분야 : 영상/UCC/사진",
+      "deadline": "2026-12-22",
       "publishedAt": "",
       "careerTags": [
         "IT/소프트웨어",
-        "기획/마케팅"
+        "기획/마케팅",
+        "패션/의류"
       ],
       "recommendationTags": [
-        "marketing",
+        "media",
         "contents",
+        "design",
+        "ux",
+        "writing",
+        "portfolio",
         "ai"
       ],
       "weightedTags": {
-        "marketing": 8,
-        "contents": 6,
+        "media": 8,
+        "contents": 8,
+        "design": 8,
+        "ux": 7,
+        "writing": 5,
+        "portfolio": 5,
         "ai": 4
       },
       "recommendationType": "competition",
@@ -1381,6 +1504,67 @@
       "active": true
     },
     {
+      "id": "933752738b2dc54b",
+      "title": "제1회 착한전국꽃배달 AI CM송 SNS 홍보 공모전",
+      "type": "공모전",
+      "source": "위비티",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112755",
+      "summary": "분야 : 광고/마케팅",
+      "deadline": "2027-01-10",
+      "publishedAt": "",
+      "careerTags": [
+        "IT/소프트웨어",
+        "기획/마케팅"
+      ],
+      "recommendationTags": [
+        "marketing",
+        "contents",
+        "ai"
+      ],
+      "weightedTags": {
+        "marketing": 8,
+        "contents": 6,
+        "ai": 4
+      },
+      "recommendationType": "competition",
+      "recommendationCat": "project",
+      "baseWeight": 7,
+      "recommendedGrades": [
+        2,
+        3
+      ],
+      "taggedBy": "keyword",
+      "active": true
+    },
+    {
+      "id": "2672303d7172c0a2",
+      "title": "[잠자리 프렌즈 53기] 무제한 숙박 서포터즈 모집",
+      "type": "공모전",
+      "source": "위비티",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112661",
+      "summary": "분야 : 대외활동/서포터즈",
+      "deadline": "2026-12-27",
+      "publishedAt": "",
+      "careerTags": [],
+      "recommendationTags": [
+        "marketing",
+        "contents"
+      ],
+      "weightedTags": {
+        "marketing": 8,
+        "contents": 6
+      },
+      "recommendationType": "competition",
+      "recommendationCat": "project",
+      "baseWeight": 7,
+      "recommendedGrades": [
+        2,
+        3
+      ],
+      "taggedBy": "keyword",
+      "active": true
+    },
+    {
       "id": "0e0791cc133cdff9",
       "title": "2026 지역 중소기업 숏폼 영상 공모전",
       "type": "공모전",
@@ -1413,13 +1597,13 @@
       "active": true
     },
     {
-      "id": "2672303d7172c0a2",
-      "title": "[잠자리 프렌즈 53기] 무제한 숙박 서포터즈 모집",
+      "id": "0db636426d0c91f3",
+      "title": "바디앤이 첫 공식 서포터즈 앤즈(ANDS) 1기 모집.",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112661",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112641",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-27",
+      "deadline": "2026-12-21",
       "publishedAt": "",
       "careerTags": [],
       "recommendationTags": [
@@ -1482,22 +1666,26 @@
       "active": true
     },
     {
-      "id": "0db636426d0c91f3",
-      "title": "바디앤이 첫 공식 서포터즈 앤즈(ANDS) 1기 모집.",
+      "id": "0b9fff0d903a54e3",
+      "title": "대한토목학회 이음기자단 2기 모집 (토목 계열 · 미디어, 영상 계열)",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112641",
-      "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-21",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112618",
+      "summary": "분야 : 문학/글/시나리오",
+      "deadline": "2026-12-18",
       "publishedAt": "",
-      "careerTags": [],
+      "careerTags": [
+        "언론고시 (기자/PD)"
+      ],
       "recommendationTags": [
-        "marketing",
-        "contents"
+        "media",
+        "contents",
+        "writing"
       ],
       "weightedTags": {
-        "marketing": 8,
-        "contents": 6
+        "media": 8,
+        "contents": 8,
+        "writing": 5
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -1544,26 +1732,26 @@
       "active": true
     },
     {
-      "id": "0b9fff0d903a54e3",
-      "title": "대한토목학회 이음기자단 2기 모집 (토목 계열 · 미디어, 영상 계열)",
+      "id": "32b50a63c0ddaf1f",
+      "title": "[인사혁신처] 국민추천제 개편 누리집 탐정단 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112618",
-      "summary": "분야 : 문학/글/시나리오",
-      "deadline": "2026-12-18",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112587",
+      "summary": "분야 : 대외활동/서포터즈",
+      "deadline": "2027-01-31",
       "publishedAt": "",
-      "careerTags": [
-        "언론고시 (기자/PD)"
-      ],
+      "careerTags": [],
       "recommendationTags": [
-        "media",
+        "marketing",
+        "hr",
         "contents",
-        "writing"
+        "management"
       ],
       "weightedTags": {
-        "media": 8,
-        "contents": 8,
-        "writing": 5
+        "marketing": 8,
+        "hr": 7,
+        "contents": 6,
+        "management": 5
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -1608,26 +1796,22 @@
       "active": true
     },
     {
-      "id": "32b50a63c0ddaf1f",
-      "title": "[인사혁신처] 국민추천제 개편 누리집 탐정단 모집",
+      "id": "c5de360eea04e169",
+      "title": "[UNIQLO] GLOBAL MANAGEMENT PROGRAM 2027",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112587",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112583",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2027-01-31",
+      "deadline": "2027-02-28",
       "publishedAt": "",
       "careerTags": [],
       "recommendationTags": [
         "marketing",
-        "hr",
-        "contents",
-        "management"
+        "contents"
       ],
       "weightedTags": {
         "marketing": 8,
-        "hr": 7,
-        "contents": 6,
-        "management": 5
+        "contents": 6
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -1670,13 +1854,13 @@
       "active": true
     },
     {
-      "id": "c5de360eea04e169",
-      "title": "[UNIQLO] GLOBAL MANAGEMENT PROGRAM 2027",
+      "id": "411ee075f29ccc73",
+      "title": "2027년 용인시처인장애인복지관 홍보서포터즈 7기 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112583",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112571",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2027-02-28",
+      "deadline": "2026-12-25",
       "publishedAt": "",
       "careerTags": [],
       "recommendationTags": [
@@ -1726,13 +1910,13 @@
       "active": true
     },
     {
-      "id": "411ee075f29ccc73",
-      "title": "2027년 용인시처인장애인복지관 홍보서포터즈 7기 모집",
+      "id": "2085c857fca29eca",
+      "title": "[데이즈온] 건강·뷰티 서포터즈 1기 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112571",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112566",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-25",
+      "deadline": "2026-12-13",
       "publishedAt": "",
       "careerTags": [],
       "recommendationTags": [
@@ -1787,22 +1971,29 @@
       "active": true
     },
     {
-      "id": "2085c857fca29eca",
-      "title": "[데이즈온] 건강·뷰티 서포터즈 1기 모집",
+      "id": "4392a91fb4f92e0f",
+      "title": "[아모레퍼시픽] 에스트라 대학생 콘텐츠 크리에이터 A마스터 9기 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112566",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112553",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-13",
+      "deadline": "2026-12-20",
       "publishedAt": "",
-      "careerTags": [],
+      "careerTags": [
+        "기획/마케팅",
+        "언론고시 (기자/PD)"
+      ],
       "recommendationTags": [
         "marketing",
-        "contents"
+        "contents",
+        "media",
+        "writing"
       ],
       "weightedTags": {
         "marketing": 8,
-        "contents": 6
+        "contents": 8,
+        "media": 8,
+        "writing": 5
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -1852,29 +2043,22 @@
       "active": true
     },
     {
-      "id": "4392a91fb4f92e0f",
-      "title": "[아모레퍼시픽] 에스트라 대학생 콘텐츠 크리에이터 A마스터 9기 모집",
+      "id": "69da4af7cd6db376",
+      "title": "2027 경상북도 SNS 서포터즈 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112553",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112543",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-20",
+      "deadline": "2026-12-13",
       "publishedAt": "",
-      "careerTags": [
-        "기획/마케팅",
-        "언론고시 (기자/PD)"
-      ],
+      "careerTags": [],
       "recommendationTags": [
         "marketing",
-        "contents",
-        "media",
-        "writing"
+        "contents"
       ],
       "weightedTags": {
         "marketing": 8,
-        "contents": 8,
-        "media": 8,
-        "writing": 5
+        "contents": 6
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -1919,11 +2103,11 @@
       "active": true
     },
     {
-      "id": "69da4af7cd6db376",
-      "title": "2027 경상북도 SNS 서포터즈 모집",
+      "id": "a3c39730b587dcc6",
+      "title": "국회의원 주진우 청년 명예보좌관 4기 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112543",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112149",
       "summary": "분야 : 대외활동/서포터즈",
       "deadline": "2026-12-13",
       "publishedAt": "",
@@ -1979,15 +2163,17 @@
       "active": true
     },
     {
-      "id": "a3c39730b587dcc6",
-      "title": "국회의원 주진우 청년 명예보좌관 4기 모집",
+      "id": "d6f7da438c799f95",
+      "title": "[CCOMA] 여성 패션 브랜드 꼼마 앰버서더·서포터즈 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=112149",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=110894",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-13",
+      "deadline": "2026-12-31",
       "publishedAt": "",
-      "careerTags": [],
+      "careerTags": [
+        "패션/의류"
+      ],
       "recommendationTags": [
         "marketing",
         "contents"
@@ -2039,11 +2225,11 @@
       "active": true
     },
     {
-      "id": "d6f7da438c799f95",
-      "title": "[CCOMA] 여성 패션 브랜드 꼼마 앰버서더·서포터즈 모집",
+      "id": "7b157637976b1b1a",
+      "title": "[THUMB] 남성 패션 브랜드 덤 앰버서더·서포터즈 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=110894",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=110893",
       "summary": "분야 : 대외활동/서포터즈",
       "deadline": "2026-12-31",
       "publishedAt": "",
@@ -2102,24 +2288,28 @@
       "active": true
     },
     {
-      "id": "7b157637976b1b1a",
-      "title": "[THUMB] 남성 패션 브랜드 덤 앰버서더·서포터즈 모집",
+      "id": "f77cc781148326fa",
+      "title": "수원시청소년청년재단 홍보 기자단 1기 추가모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=110893",
-      "summary": "분야 : 대외활동/서포터즈",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=110233",
+      "summary": "분야 : 기타",
       "deadline": "2026-12-31",
       "publishedAt": "",
       "careerTags": [
-        "패션/의류"
+        "언론고시 (기자/PD)"
       ],
       "recommendationTags": [
         "marketing",
-        "contents"
+        "contents",
+        "media",
+        "writing"
       ],
       "weightedTags": {
         "marketing": 8,
-        "contents": 6
+        "contents": 8,
+        "media": 8,
+        "writing": 5
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -2164,28 +2354,22 @@
       "active": true
     },
     {
-      "id": "f77cc781148326fa",
-      "title": "수원시청소년청년재단 홍보 기자단 1기 추가모집",
+      "id": "f84d7911e5633efd",
+      "title": "2026 더불어민주당 은평구(을) 대학생위원회 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=110233",
-      "summary": "분야 : 기타",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=110141",
+      "summary": "분야 : 대외활동/서포터즈",
       "deadline": "2026-12-31",
       "publishedAt": "",
-      "careerTags": [
-        "언론고시 (기자/PD)"
-      ],
+      "careerTags": [],
       "recommendationTags": [
         "marketing",
-        "contents",
-        "media",
-        "writing"
+        "contents"
       ],
       "weightedTags": {
         "marketing": 8,
-        "contents": 8,
-        "media": 8,
-        "writing": 5
+        "contents": 6
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -2231,22 +2415,29 @@
       "active": true
     },
     {
-      "id": "f84d7911e5633efd",
-      "title": "2026 더불어민주당 은평구(을) 대학생위원회 모집",
+      "id": "57ace146c328c5f8",
+      "title": "2026 도외 유튜버 대상 제주 장기체류 콘텐츠 제작 지원",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=110141",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=109446",
       "summary": "분야 : 대외활동/서포터즈",
       "deadline": "2026-12-31",
       "publishedAt": "",
-      "careerTags": [],
+      "careerTags": [
+        "기획/마케팅",
+        "언론고시 (기자/PD)"
+      ],
       "recommendationTags": [
         "marketing",
-        "contents"
+        "contents",
+        "media",
+        "writing"
       ],
       "weightedTags": {
         "marketing": 8,
-        "contents": 6
+        "contents": 8,
+        "media": 8,
+        "writing": 5
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -2296,29 +2487,22 @@
       "active": true
     },
     {
-      "id": "57ace146c328c5f8",
-      "title": "2026 도외 유튜버 대상 제주 장기체류 콘텐츠 제작 지원",
+      "id": "4aea4dfe0c09f01e",
+      "title": "2026 더불어민주당 노원구(갑) 대학생위원회 신규위원 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=109446",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=109310",
       "summary": "분야 : 대외활동/서포터즈",
       "deadline": "2026-12-31",
       "publishedAt": "",
-      "careerTags": [
-        "기획/마케팅",
-        "언론고시 (기자/PD)"
-      ],
+      "careerTags": [],
       "recommendationTags": [
         "marketing",
-        "contents",
-        "media",
-        "writing"
+        "contents"
       ],
       "weightedTags": {
         "marketing": 8,
-        "contents": 8,
-        "media": 8,
-        "writing": 5
+        "contents": 6
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
@@ -2371,13 +2555,13 @@
       "active": true
     },
     {
-      "id": "4aea4dfe0c09f01e",
-      "title": "2026 더불어민주당 노원구(갑) 대학생위원회 신규위원 모집",
+      "id": "577608796cb127c3",
+      "title": "2026년 건설안전 국민감시단 모집",
       "type": "공모전",
       "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=109310",
+      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=106515",
       "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-31",
+      "deadline": "2026-12-13",
       "publishedAt": "",
       "careerTags": [],
       "recommendationTags": [
@@ -2424,34 +2608,6 @@
         "economics": 7,
         "startup": 7,
         "software": 6
-      },
-      "recommendationType": "competition",
-      "recommendationCat": "project",
-      "baseWeight": 7,
-      "recommendedGrades": [
-        2,
-        3
-      ],
-      "taggedBy": "keyword",
-      "active": true
-    },
-    {
-      "id": "577608796cb127c3",
-      "title": "2026년 건설안전 국민감시단 모집",
-      "type": "공모전",
-      "source": "위비티",
-      "url": "https://www.wevity.com/?c=find&gbn=viewok&ix=106515",
-      "summary": "분야 : 대외활동/서포터즈",
-      "deadline": "2026-12-13",
-      "publishedAt": "",
-      "careerTags": [],
-      "recommendationTags": [
-        "marketing",
-        "contents"
-      ],
-      "weightedTags": {
-        "marketing": 8,
-        "contents": 6
       },
       "recommendationType": "competition",
       "recommendationCat": "project",
